@@ -1,0 +1,7 @@
+*.log
+*.net
+*.op.raw
+*.raw
+.history
+.history/*
+.history/**
